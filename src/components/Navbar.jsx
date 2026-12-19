@@ -25,6 +25,9 @@ export default function Header() {
             <a href="/#/projects" className="text-slate-600 hover:text-[#387ed1] transition duration-100 text-[18px]">
               Projects
             </a>
+            <a href="/#/opensource" className="text-slate-600 hover:text-[#387ed1] transition duration-100 text-[18px]">
+              Open Source
+            </a>
           </nav>
 
           <button
@@ -63,8 +66,11 @@ export default function Header() {
           {/* <a href="/paper_implementations" className="block py-2 px-4 text-sm text-slate-600 hover:bg-slate-100">
             Paper Implementations
           </a> */}
-          <a href="/#/projects" className="block py-2 px-4 text-sm text-slate-600 hover:bg-slate-100 rounded-b-lg">
+          <a href="/#/projects" className="block py-2 px-4 text-sm text-slate-600 hover:bg-slate-100">
             Projects
+          </a>
+          <a href="/#/opensource" className="block py-2 px-4 text-sm text-slate-600 hover:bg-slate-100 rounded-b-lg">
+            Open Source
           </a>
         </div>
       </div>
