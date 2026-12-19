@@ -3,48 +3,48 @@ import Card from "../components/card";
 
 export default function Projects() {
   const projects = [
-    {
-      title: "Research Paper Implementations",
-      description:
-        "Implemented and experimented with core ML/DL architectures from research papers like Attention is All You Need, VAE, LoRA, UNET, ResNet, VGGNet.",
-      github:
-        "https://github.com/Sashreekkumar/research-paper-implementations",
-    },
-    {
-      title: "Malaria Vector Taxon Classifier",
-      description:
-        "The pipeline combines MAF-based filtering with Sparse PCA (Truncated SVD) to efficiently reduce high-dimensional genomic data while preserving population-level structure. The resulting representations are then used by a 1D CNN to learn structured patterns and perform robust multiclass species classification. A comparison with XGBoost is also carried out.",
-      github:
-        "https://github.com/Sashreekkumar/malaria-vector-taxon-classifier",
-    },
-    {
-      title: "Spanish EIT Transcription Pipeline",
-      description:
-        "An automated pipeline that transcribes Spanish Elicited Imitation Task (EIT) audio recordings using Faster Whisper and Silero VAD, then matches each transcription to a set of 30 target stimulus sentences using Levenshtein distance, outputting structured results to Excel for linguistic analysis.",
-      github:
-        "https://github.com/Sashreekkumar/spanish-eit-transcription-pipeline",
-    },
-    {
-      title: "Classical Machine Learning Projects",
-      description:
-        "Built complete ML pipelines covering data exploration, preprocessing, modeling, hyperparameter tuning, and evaluation.",
-      github:
-        "https://github.com/Sashreekkumar/machine-learning-projects",
-    },
-    {
-      title: "Neural Networks from Scratch (NumPy)",
-      description:
-        "Built a neural network framework using NumPy with layers, activations, and optimizers.",
-      github:
-        "https://github.com/Sashreekkumar/Neural_Network_from_Scratch",
-    },
-    {
-      title: "Micrograd from Scratch",
-      description:
-        "Implemented a minimal automatic differentiation engine to understand backpropagation deeply.",
-      github:
-        "https://github.com/Sashreekkumar/micrograd-rust-and-python",
-    },
+   {
+    title: "Adaptive Noise Cancellation & Speech Enhancement",
+    description:
+      "A speech enhancement pipeline combining deep learning and digital signal processing. Fine-tuned DeepFilterNet3 for speech enhancement and integrated adaptive NLMS filtering for residual noise cancellation. Includes synthetic dataset generation, objective speech-quality evaluation, ONNX deployment, and edge-device optimization.",
+    github: "https://github.com/Sashreekkumar/Adaptive-Noise-Cancellation",
+  },
+  {
+    title: "Malaria Vector Taxon Classifier",
+    description:
+      "An ML pipeline for analysing large-scale genomic data from malaria vector populations. Implements minor allele frequency filtering, dimensionality reduction using Truncated SVD, and classification using 1D CNNs and XGBoost to investigate population-level genetic structure.",
+    github: "https://github.com/Sashreekkumar/malaria-vector-taxon-classifier",
+  },
+  {
+    title: "Spanish EIT Transcription Pipeline",
+    description:
+      "An automated speech transcription and evaluation pipeline for Spanish audio recordings. Uses Faster-Whisper for transcription and Silero VAD for voice activity detection, followed by Levenshtein-distance-based evaluation against target stimulus sentences. Generates structured Excel reports.",
+    github: "https://github.com/Sashreekkumar/spanish-eit-transcription-pipeline",
+  },
+  {
+    title: "Research Paper Implementations",
+    description:
+      "A collection of implementations exploring foundational deep learning architectures and research papers, including Attention Is All You Need, Variational Autoencoders, LoRA, U-Net, ResNet, and VGGNet. Focuses on understanding the underlying architectures and translating research concepts into working implementations.",
+    github: "https://github.com/Sashreekkumar/research-paper-implementations",
+  },
+  {
+    title: "Neural Networks from Scratch (NumPy)",
+    description:
+      "Implementation of neural network components from first principles using NumPy. Explores forward propagation, backpropagation, activation functions, loss functions, and gradient-based optimization without relying on deep learning frameworks.",
+    github: "https://github.com/Sashreekkumar/Neural_Network_from_Scratch",
+  },
+  // {
+  //   title: "Micrograd from Scratch",
+  //   description:
+  //     "An implementation of a lightweight automatic differentiation engine inspired by micrograd. Explores computational graphs, scalar-valued operations, reverse-mode automatic differentiation, and backpropagation to understand the foundations of neural network training.",
+  //   github: "https://github.com/Sashreekkumar/micrograd-rust-and-python",
+  // },
+  {
+    title: "Classical Machine Learning Projects",
+    description:
+      "A collection of classical machine learning projects covering exploratory data analysis, feature engineering, data preprocessing, model selection, hyperparameter tuning, and model evaluation across different datasets.",
+    github: "https://github.com/Sashreekkumar/machine-learning-projects",
+  },
   ];
 
   return (

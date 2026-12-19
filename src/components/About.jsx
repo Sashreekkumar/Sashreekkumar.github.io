@@ -74,30 +74,30 @@ export default function About() {
 
         <div className="text-slate-700 leading-relaxed">
           <p className="mb-6">
-            I'm currently an Electronics Engineering undergraduate at Chaitanya
-            Bharathi Institute of Technology, heading into my junior year. Most
-            of my work and curiosity right now revolve around AI and machine
-            learning, especially the intersection of AI with healthcare and
-            real-world systems.
+            I'm a third-year Electronics Engineering undergraduate at Chaitanya Bharathi Institute of Technology, Hyderabad. I'm interested in building intelligent systems, with most of my work currently revolving around machine learning, AI engineering, and their applications in real-world problems. I enjoy understanding how things work under the hood just as much as building things with them.
           </p>
 
           <p className="mb-6">
-            I previously interned at International Institute of Information
-            Technology Hyderabad, where I worked on computer vision for
-            healthcare applications. My work involved building a YOLO-based
-            pipeline for colonoscopy polyp detection and segmentation.
+            I previously interned at IIIT Hyderabad's IHub-Data, where I worked on computer vision for healthcare applications. My work involved developing YOLO-based pipelines for medical image analysis, including colonoscopy polyp detection and segmentation, and exploring segmentation approaches for lung imaging.
           </p>
 
-          <p className="mb-6">
-            Outside academics and projects, I enjoy learning things across
-            completely different domains. I’m a FIDE-rated chess player, read
-            books somewhat eclectically, and generally like diving into subjects
-            just because they seem interesting. I also enjoy writing, mostly
-            about technical topics, books, and occasionally things that aren’t
-            technical at all.
+          {/* <p className="mb-6">
+            More recently, I've been working on speech enhancement and adaptive noise cancellation, exploring the intersection of deep learning and traditional signal processing. This has involved experimenting with neural speech enhancement models, adaptive filtering algorithms, and optimizing models for resource-constrained edge devices.
             <br />
             <span className="italic">PS: blogs coming soon.</span>
+          </p> */}
+
+          <p className="mb-6">
+            Beyond individual projects, I've also enjoyed building things with people. I've been involved in my university's technical community, organizing workshops, working on developer-focused initiatives, and helping students get started with tools like Git and GitHub. I particularly enjoy the collaborative side of engineering, whether that's building something together or helping others learn.
+  
           </p>
+
+          <p className="mb-6">
+            Outside engineering, I'm a FIDE-rated chess player, an eclectic reader, and someone who enjoys exploring subjects well outside my usual areas of interest. I like picking up new hobbies, going down intellectual rabbit holes, and learning things simply because they seem interesting.
+  
+          </p>
+
+
 
           <p className="mb-6">
             I’m also into photography{" "}

@@ -2,7 +2,7 @@ export default function DownloadResume() {
   return (
     <div className="mt-4 mb-12 ml-5">
       <a
-        href="https://drive.google.com/uc?export=download&id=17BRQr1Z4NAVs_Zw9G3toJHe8me8Qmz70"
+        href="https://drive.google.com/file/d/1T__m9MK2HZjnOsuRXLfkemBxAIpIl81R/view?usp=sharing"
         target="_blank"
         rel="noopener noreferrer"
         className="
@@ -33,7 +33,7 @@ export default function DownloadResume() {
           />
         </svg>
 
-        <span>Download Resume</span>
+        <span>Get Resume</span>
       </a>
     </div>
   );
